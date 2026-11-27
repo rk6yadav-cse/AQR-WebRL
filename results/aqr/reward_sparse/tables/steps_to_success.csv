@@ -1,0 +1,13 @@
+task_id,task_split,base_method,method,mean_censored_steps,median_censored_steps,success_rate,mean_no_op_rate,mean_revisit_ratio,mean_latency_ms
+miniwob/click-button-v1,train,aqr_dqn,aqr_dqn,1.582,1.0,0.938,0.0185,0.016444444444444442,5.158900215591227
+miniwob/click-button-v1,train,fourier_dqn,fourier_dqn,1.9,1.0,0.906,0.0445,0.03955555555555556,4.252408269659888
+miniwob/click-button-v1,train,gnn_matched_dqn,gnn_matched_dqn,1.824,1.0,0.91,0.0285,0.025333333333333333,3.995141439058352
+miniwob/click-button-v1,train,vqqn_dqn,vqqn_dqn,1.456,1.0,0.952,0.01175,0.010444444444444445,10.347939433840414
+miniwob/click-checkboxes-v1,train,aqr_dqn,aqr_dqn,9.936,11.0,0.108,0.0,0.0,5.7547620328182045
+miniwob/click-checkboxes-v1,train,fourier_dqn,fourier_dqn,9.924,11.0,0.11,0.0,0.0,4.222390554643546
+miniwob/click-checkboxes-v1,train,gnn_matched_dqn,gnn_matched_dqn,9.768,11.0,0.126,0.0,0.0,4.1888117621808005
+miniwob/click-checkboxes-v1,train,vqqn_dqn,vqqn_dqn,9.97,11.0,0.104,0.0,0.0,10.583484142560822
+miniwob/enter-text-v1,train,aqr_dqn,aqr_dqn,2.452,2.0,0.96,0.03666666666666667,0.033846153846153845,6.001055783349632
+miniwob/enter-text-v1,train,fourier_dqn,fourier_dqn,2.066,2.0,0.994,0.0055,0.005076923076923077,4.340396417159354
+miniwob/enter-text-v1,train,gnn_matched_dqn,gnn_matched_dqn,2.092,2.0,0.992,0.007333333333333333,0.00676923076923077,3.766304949958188
+miniwob/enter-text-v1,train,vqqn_dqn,vqqn_dqn,2.052,2.0,0.996,0.0036666666666666666,0.003384615384615385,8.914030234445818

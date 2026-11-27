@@ -1,0 +1,29 @@
+# Stage 2b - the decisive experiment (plan section 12, "immediate first experiment").
+# Does VQQN beat equally tuned, capacity-controlled classical critics, and in particular
+# the Fourier-feature control that shares its projection, readout and 40 core parameters?
+# Outcome decides whether Stage 3/4 emphasise AQR (outcome A/B) or a controlled
+# characterisation (outcome C).
+extends: ../base.yaml
+name: stage2_decisive
+hparams_file: configs/aqr/selected/stage2_hparams.yaml   # from stage2_tuning; delete this line to use base.yaml defaults
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/enter-text-v1
+  - miniwob/click-checkboxes-v1
+methods:
+  - random
+  - gnn_dqn               # B1 tuned classical
+  - gnn_matched_dqn       # B2 capacity control
+  - fourier_dqn           # B3 Fourier control
+  - vqqn_dqn              # B4 pure VQQN
+  - residual_vqqn_dqn     # B5 residual VQQN
+  - residual_fourier_dqn  # classical twin of B5
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+primary_contrast: {treatment: vqqn_dqn, control: fourier_dqn, metric: macro_success, alternative: two-sided}
+secondary_contrasts:
+  - {treatment: vqqn_dqn, control: gnn_matched_dqn, metric: macro_success}
+  - {treatment: vqqn_dqn, control: gnn_dqn, metric: macro_success}
+  - {treatment: residual_vqqn_dqn, control: residual_fourier_dqn, metric: macro_success}
+  - {treatment: residual_vqqn_dqn, control: gnn_dqn, metric: macro_success}
+  - {treatment: fourier_dqn, control: gnn_matched_dqn, metric: macro_success}
+  - {treatment: vqqn_dqn, control: fourier_dqn, metric: macro_auc}

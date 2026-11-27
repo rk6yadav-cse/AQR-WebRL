@@ -1,0 +1,40 @@
+# Stage 5 - RQ4 Level-1 generalisation: one agent trained on all 8 main tasks, evaluated
+# zero-shot on 4 held-out task families plus Level-2 interface perturbations.
+extends: ../base.yaml
+name: generalization_multitask
+hparams_file: configs/aqr/selected/stage2_hparams.yaml
+training_mode: multi_task
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/enter-text-v1
+  - miniwob/click-button-sequence-v1
+  - miniwob/form-sequence-2-v1
+  - miniwob/click-checkboxes-v1
+  - miniwob/click-option-v1
+  - miniwob/navigate-tree-v1
+  - miniwob/click-link-v1
+heldout_tasks:
+  - miniwob/click-tab-2-v1
+  - miniwob/use-autocomplete-nodelay-v1
+  - miniwob/login-user-v1
+  - miniwob/click-dialog-2-v1
+methods:
+  - gnn_dqn
+  - gnn_matched_dqn
+  - fourier_dqn
+  - vqqn_dqn
+  - aqr_dqn
+  - aqr_classical_dqn
+seeds: [0, 1, 2, 3, 4]
+train_interactions: 40000          # 5k per task, round-robin across tasks
+eval_interval: 4000
+checkpoint_eval_episodes: 10
+eval_episodes: 50
+perturbation_eval: [shuffle_order, geometry_shift, paraphrase, distractors, combined]
+perturbation_eval_episodes: 30
+dqn:
+  replay_capacity: 100000
+primary_contrast: {treatment: aqr_dqn, control: aqr_classical_dqn, metric: heldout_macro_success}
+secondary_contrasts:
+  - {treatment: vqqn_dqn, control: fourier_dqn, metric: heldout_macro_success}
+  - {treatment: aqr_dqn, control: gnn_matched_dqn, metric: heldout_macro_success}

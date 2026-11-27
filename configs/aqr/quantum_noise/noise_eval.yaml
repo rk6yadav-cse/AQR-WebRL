@@ -1,0 +1,11 @@
+# Stage 5 - RQ5 evaluation overlay: finite-shot and noisy evaluation of frozen policies.
+# Used with `python -m aqr_webrl.evaluate_suite --stages noise` on a trained suite.
+# Rates follow the plan's table (Qiskit-Aer depolarizing conventions).
+extends: ../base.yaml
+name: noise_eval
+noise_eval: [ideal, shots_100, shots_1000, low, moderate, high]
+noise_eval_episodes: 50
+noise_conditions:
+  low: {one_qubit_error: 0.001, two_qubit_error: 0.005, readout_error: 0.01, shots: 1024}
+  moderate: {one_qubit_error: 0.003, two_qubit_error: 0.010, readout_error: 0.02, shots: 1024}
+  high: {one_qubit_error: 0.005, two_qubit_error: 0.020, readout_error: 0.05, shots: 1024}

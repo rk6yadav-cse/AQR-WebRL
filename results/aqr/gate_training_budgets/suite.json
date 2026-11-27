@@ -1,0 +1,332 @@
+{
+  "created_at": "2026-09-29 07:49:00",
+  "suite_id": "gate_training_budgets",
+  "config": "configs\\aqr\\ablations\\gate_training_budgets.yaml",
+  "training_mode": "single_task",
+  "tasks": [
+    "miniwob/click-checkboxes-v1",
+    "miniwob/form-sequence-2-v1"
+  ],
+  "heldout_tasks": [],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "methods": {
+    "aqr_dqn@t00": {
+      "name": "aqr_dqn@t00",
+      "base_method": "aqr_dqn",
+      "dqn": {
+        "gamma": 0.9,
+        "replay_capacity": 50000,
+        "batch_size": 64,
+        "learning_starts": 500,
+        "learning_rate": 0.0003,
+        "encoder_learning_rate": 0.0001,
+        "branch_learning_rate": 0.001,
+        "gate_learning_rate": null,
+        "train_every": 4,
+        "gradient_steps_per_train": 4,
+        "target_update_interval": 500,
+        "epsilon_start": 1.0,
+        "epsilon_end": 0.05,
+        "epsilon_decay_fraction": 0.6,
+        "grad_clip_norm": 1.0,
+        "n_step": 3,
+        "success_replay_fraction": 0.35,
+        "success_priority_boost": 2.0,
+        "priority_alpha": 0.6,
+        "priority_beta_start": 0.4,
+        "priority_beta_end": 1.0,
+        "reward_shaping_lambda": 0.1
+      },
+      "model": {
+        "hidden_dim": 128,
+        "head_norm": "none",
+        "gnn_layers": 2,
+        "gnn_dim": 96,
+        "projection_dim": 64,
+        "matched_target": "vqqn_branch",
+        "matched_hidden_dim": null,
+        "fourier_features": null,
+        "residual_scale_init": 0.1
+      },
+      "quantum": {
+        "qubits": 4,
+        "layers": 2,
+        "encoding": "reupload",
+        "entanglement": "ring",
+        "observables": "z_zz"
+      },
+      "gate": {
+        "mode": "learned",
+        "hidden_dim": 16,
+        "init_bias": 2.0,
+        "detach_features": true,
+        "use_classical_margin": true,
+        "compute_cost_weight": 0.01,
+        "budget": 0.1,
+        "budget_weight": 1.0,
+        "binarize_weight": 0.01,
+        "warmup_updates": 500,
+        "random_rate": 0.5,
+        "threshold": 0.5,
+        "calibration_states": 2000,
+        "shortlist_k": 0
+      },
+      "overrides": {
+        "dqn": {
+          "gamma": 0.9,
+          "learning_rate": 0.0003
+        },
+        "gate": {
+          "budget": 0.1,
+          "budget_weight": 1.0
+        }
+      }
+    },
+    "aqr_dqn@t01": {
+      "name": "aqr_dqn@t01",
+      "base_method": "aqr_dqn",
+      "dqn": {
+        "gamma": 0.9,
+        "replay_capacity": 50000,
+        "batch_size": 64,
+        "learning_starts": 500,
+        "learning_rate": 0.0003,
+        "encoder_learning_rate": 0.0001,
+        "branch_learning_rate": 0.001,
+        "gate_learning_rate": null,
+        "train_every": 4,
+        "gradient_steps_per_train": 4,
+        "target_update_interval": 500,
+        "epsilon_start": 1.0,
+        "epsilon_end": 0.05,
+        "epsilon_decay_fraction": 0.6,
+        "grad_clip_norm": 1.0,
+        "n_step": 3,
+        "success_replay_fraction": 0.35,
+        "success_priority_boost": 2.0,
+        "priority_alpha": 0.6,
+        "priority_beta_start": 0.4,
+        "priority_beta_end": 1.0,
+        "reward_shaping_lambda": 0.1
+      },
+      "model": {
+        "hidden_dim": 128,
+        "head_norm": "none",
+        "gnn_layers": 2,
+        "gnn_dim": 96,
+        "projection_dim": 64,
+        "matched_target": "vqqn_branch",
+        "matched_hidden_dim": null,
+        "fourier_features": null,
+        "residual_scale_init": 0.1
+      },
+      "quantum": {
+        "qubits": 4,
+        "layers": 2,
+        "encoding": "reupload",
+        "entanglement": "ring",
+        "observables": "z_zz"
+      },
+      "gate": {
+        "mode": "learned",
+        "hidden_dim": 16,
+        "init_bias": 2.0,
+        "detach_features": true,
+        "use_classical_margin": true,
+        "compute_cost_weight": 0.01,
+        "budget": 0.25,
+        "budget_weight": 1.0,
+        "binarize_weight": 0.01,
+        "warmup_updates": 500,
+        "random_rate": 0.5,
+        "threshold": 0.5,
+        "calibration_states": 2000,
+        "shortlist_k": 0
+      },
+      "overrides": {
+        "dqn": {
+          "gamma": 0.9,
+          "learning_rate": 0.0003
+        },
+        "gate": {
+          "budget": 0.25,
+          "budget_weight": 1.0
+        }
+      }
+    },
+    "aqr_dqn@t02": {
+      "name": "aqr_dqn@t02",
+      "base_method": "aqr_dqn",
+      "dqn": {
+        "gamma": 0.9,
+        "replay_capacity": 50000,
+        "batch_size": 64,
+        "learning_starts": 500,
+        "learning_rate": 0.0003,
+        "encoder_learning_rate": 0.0001,
+        "branch_learning_rate": 0.001,
+        "gate_learning_rate": null,
+        "train_every": 4,
+        "gradient_steps_per_train": 4,
+        "target_update_interval": 500,
+        "epsilon_start": 1.0,
+        "epsilon_end": 0.05,
+        "epsilon_decay_fraction": 0.6,
+        "grad_clip_norm": 1.0,
+        "n_step": 3,
+        "success_replay_fraction": 0.35,
+        "success_priority_boost": 2.0,
+        "priority_alpha": 0.6,
+        "priority_beta_start": 0.4,
+        "priority_beta_end": 1.0,
+        "reward_shaping_lambda": 0.1
+      },
+      "model": {
+        "hidden_dim": 128,
+        "head_norm": "none",
+        "gnn_layers": 2,
+        "gnn_dim": 96,
+        "projection_dim": 64,
+        "matched_target": "vqqn_branch",
+        "matched_hidden_dim": null,
+        "fourier_features": null,
+        "residual_scale_init": 0.1
+      },
+      "quantum": {
+        "qubits": 4,
+        "layers": 2,
+        "encoding": "reupload",
+        "entanglement": "ring",
+        "observables": "z_zz"
+      },
+      "gate": {
+        "mode": "learned",
+        "hidden_dim": 16,
+        "init_bias": 2.0,
+        "detach_features": true,
+        "use_classical_margin": true,
+        "compute_cost_weight": 0.01,
+        "budget": 0.5,
+        "budget_weight": 1.0,
+        "binarize_weight": 0.01,
+        "warmup_updates": 500,
+        "random_rate": 0.5,
+        "threshold": 0.5,
+        "calibration_states": 2000,
+        "shortlist_k": 0
+      },
+      "overrides": {
+        "dqn": {
+          "gamma": 0.9,
+          "learning_rate": 0.0003
+        },
+        "gate": {
+          "budget": 0.5,
+          "budget_weight": 1.0
+        }
+      }
+    }
+  },
+  "run_ids": [
+    "aqr_dqn_at_t00__click_checkboxes_v1__s0",
+    "aqr_dqn_at_t01__click_checkboxes_v1__s0",
+    "aqr_dqn_at_t02__click_checkboxes_v1__s0",
+    "aqr_dqn_at_t00__form_sequence_2_v1__s0",
+    "aqr_dqn_at_t01__form_sequence_2_v1__s0",
+    "aqr_dqn_at_t02__form_sequence_2_v1__s0",
+    "aqr_dqn_at_t00__click_checkboxes_v1__s1",
+    "aqr_dqn_at_t01__click_checkboxes_v1__s1",
+    "aqr_dqn_at_t02__click_checkboxes_v1__s1",
+    "aqr_dqn_at_t00__form_sequence_2_v1__s1",
+    "aqr_dqn_at_t01__form_sequence_2_v1__s1",
+    "aqr_dqn_at_t02__form_sequence_2_v1__s1",
+    "aqr_dqn_at_t00__click_checkboxes_v1__s2",
+    "aqr_dqn_at_t01__click_checkboxes_v1__s2",
+    "aqr_dqn_at_t02__click_checkboxes_v1__s2",
+    "aqr_dqn_at_t00__form_sequence_2_v1__s2",
+    "aqr_dqn_at_t01__form_sequence_2_v1__s2",
+    "aqr_dqn_at_t02__form_sequence_2_v1__s2",
+    "aqr_dqn_at_t00__click_checkboxes_v1__s3",
+    "aqr_dqn_at_t01__click_checkboxes_v1__s3",
+    "aqr_dqn_at_t02__click_checkboxes_v1__s3",
+    "aqr_dqn_at_t00__form_sequence_2_v1__s3",
+    "aqr_dqn_at_t01__form_sequence_2_v1__s3",
+    "aqr_dqn_at_t02__form_sequence_2_v1__s3",
+    "aqr_dqn_at_t00__click_checkboxes_v1__s4",
+    "aqr_dqn_at_t01__click_checkboxes_v1__s4",
+    "aqr_dqn_at_t02__click_checkboxes_v1__s4",
+    "aqr_dqn_at_t00__form_sequence_2_v1__s4",
+    "aqr_dqn_at_t01__form_sequence_2_v1__s4",
+    "aqr_dqn_at_t02__form_sequence_2_v1__s4"
+  ],
+  "primary_contrast": null,
+  "secondary_contrasts": [],
+  "invocations": [
+    {
+      "at": "2026-09-29 07:49:00",
+      "argv": [
+        "--config",
+        "configs\\aqr\\ablations\\gate_training_budgets.yaml",
+        "--suite-id",
+        "gate_training_budgets",
+        "--device",
+        "cuda",
+        "--simulator-device",
+        "cpu",
+        "--shard",
+        "1",
+        "--num-shards",
+        "4",
+        "--torch-threads",
+        "2"
+      ],
+      "device": "cuda"
+    },
+    {
+      "at": "2026-09-29 07:49:02",
+      "argv": [
+        "--config",
+        "configs\\aqr\\ablations\\gate_training_budgets.yaml",
+        "--suite-id",
+        "gate_training_budgets",
+        "--device",
+        "cuda",
+        "--simulator-device",
+        "cpu",
+        "--shard",
+        "2",
+        "--num-shards",
+        "4",
+        "--torch-threads",
+        "2"
+      ],
+      "device": "cuda"
+    },
+    {
+      "at": "2026-09-29 07:49:08",
+      "argv": [
+        "--config",
+        "configs\\aqr\\ablations\\gate_training_budgets.yaml",
+        "--suite-id",
+        "gate_training_budgets",
+        "--device",
+        "cuda",
+        "--simulator-device",
+        "cpu",
+        "--shard",
+        "3",
+        "--num-shards",
+        "4",
+        "--torch-threads",
+        "2"
+      ],
+      "device": "cuda"
+    }
+  ]
+}

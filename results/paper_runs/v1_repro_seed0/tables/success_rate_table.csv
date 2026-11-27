@@ -1,0 +1,5 @@
+task_id,config_name,algorithm,mean_success_rate,std_success_rate,median_success_rate,ci95_low,ci95_high,best_success_rate,seeds
+miniwob/click-button-v1,v1_repro_classical_seed0,gnn_dqn,0.88,0.0,0.88,0.88,0.88,0.88,1
+miniwob/click-button-v1,v1_repro_classical_seed0,gnn_matched_dqn,0.58,0.0,0.58,0.58,0.58,0.58,1
+miniwob/enter-text-v1,v1_repro_classical_seed0,gnn_dqn,1.0,0.0,1.0,1.0,1.0,1.0,1
+miniwob/enter-text-v1,v1_repro_classical_seed0,gnn_matched_dqn,0.82,0.0,0.82,0.82,0.82,0.82,1

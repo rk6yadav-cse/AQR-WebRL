@@ -1,0 +1,37 @@
+# Stage 4 - primary evaluation on the frozen 8-task suite (plan sections 3-6).
+# Register primary_contrast BEFORE running. Default is two-sided; switch to
+# `alternative: greater` only if the directional hypothesis H1 is pre-registered.
+extends: ../base.yaml
+name: stage4_main
+hparams_file: configs/aqr/selected/stage2_hparams.yaml
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/enter-text-v1
+  - miniwob/click-button-sequence-v1
+  - miniwob/form-sequence-2-v1
+  - miniwob/click-checkboxes-v1
+  - miniwob/click-option-v1
+  - miniwob/navigate-tree-v1
+  - miniwob/click-link-v1
+methods:
+  - random
+  - gnn_dqn               # B1
+  - gnn_matched_dqn       # B2
+  - fourier_dqn           # B3
+  - vqqn_dqn              # B4
+  - residual_vqqn_dqn     # B5
+  - aqr_dqn               # P1 proposed
+  - aqr_classical_dqn     # C1 gate without quantum
+  - aqr_random_gate_dqn   # C2 random gate
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+gate_budget_eval: [0.1, 0.25, 0.5, 0.75, 1.0]
+gate_eval_episodes: 50
+primary_contrast: {treatment: aqr_dqn, control: aqr_classical_dqn, metric: macro_success, alternative: two-sided}
+secondary_contrasts:
+  - {treatment: aqr_dqn, control: gnn_matched_dqn, metric: macro_success}
+  - {treatment: aqr_dqn, control: fourier_dqn, metric: macro_success}
+  - {treatment: aqr_dqn, control: gnn_dqn, metric: macro_success}
+  - {treatment: aqr_dqn, control: residual_vqqn_dqn, metric: macro_success}
+  - {treatment: aqr_dqn, control: aqr_random_gate_dqn, metric: macro_success}
+  - {treatment: vqqn_dqn, control: fourier_dqn, metric: macro_success}
+  - {treatment: aqr_dqn, control: aqr_classical_dqn, metric: macro_auc}

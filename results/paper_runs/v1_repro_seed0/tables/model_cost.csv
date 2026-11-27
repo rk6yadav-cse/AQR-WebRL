@@ -1,0 +1,5 @@
+run_id,config_name,task_id,algorithm,seed,encoder_parameters,critic_parameters,total_parameters,qubits,circuit_layers,circuit_depth,rotation_gate_count,cnot_gate_count,measurement_count,shot_count,quantum_device,diff_method,entanglement,data_reuploading,circuit_calls,training_time_seconds,peak_cuda_memory_bytes
+v1_repro_seed0_v1_repro_classical_seed0_gnn_dqn_click_button_v1_seed0,v1_repro_classical_seed0,miniwob/click-button-v1,gnn_dqn,0,45408,55681,101089,,,,,,,,,,,,,2698.3067321004346,22101504
+v1_repro_seed0_v1_repro_classical_seed0_gnn_matched_dqn_click_button_v1_seed0,v1_repro_classical_seed0,miniwob/click-button-v1,gnn_matched_dqn,0,45408,4897,50305,,,,,,,,,,,,,2293.255570700392,20490752
+v1_repro_seed0_v1_repro_classical_seed0_gnn_dqn_enter_text_v1_seed0,v1_repro_classical_seed0,miniwob/enter-text-v1,gnn_dqn,0,45408,55681,101089,,,,,,,,,,,,,2321.7438727999106,20598272
+v1_repro_seed0_v1_repro_classical_seed0_gnn_matched_dqn_enter_text_v1_seed0,v1_repro_classical_seed0,miniwob/enter-text-v1,gnn_matched_dqn,0,45408,4897,50305,,,,,,,,,,,,,2336.179121799767,19267072

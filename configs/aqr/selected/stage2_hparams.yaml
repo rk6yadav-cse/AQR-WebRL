@@ -1,0 +1,35 @@
+methods:
+  aqr_classical_dqn:
+    dqn:
+      gamma: 0.9
+      learning_rate: 0.0003
+  aqr_dqn:
+    dqn:
+      gamma: 0.9
+      learning_rate: 0.0003
+  fourier_dqn:
+    dqn:
+      gamma: 0.9
+      learning_rate: 0.0003
+  gnn_dqn:
+    dqn:
+      gamma: 0.9
+      learning_rate: 0.0001
+  gnn_matched_dqn:
+    dqn:
+      gamma: 0.9
+      learning_rate: 0.0003
+  residual_fourier_dqn:
+    dqn:
+      gamma: 0.95
+      learning_rate: 0.0001
+  residual_vqqn_dqn:
+    dqn:
+      gamma: 0.9
+      learning_rate: 0.0001
+  vqqn_dqn:
+    dqn:
+      gamma: 0.9
+      learning_rate: 0.0003
+metric: auc
+selected_from: results\aqr\stage2_tuning

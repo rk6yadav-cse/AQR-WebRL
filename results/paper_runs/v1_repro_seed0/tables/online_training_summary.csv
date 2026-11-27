@@ -1,0 +1,5 @@
+task_id,config_name,algorithm,seed,online_training_success_mean,mean_episode_reward,mean_episode_steps
+miniwob/click-button-v1,v1_repro_classical_seed0,gnn_dqn,0,0.6532258064516129,0.5301542776998598,3.506311360448808
+miniwob/click-button-v1,v1_repro_classical_seed0,gnn_matched_dqn,0,0.5937855248200076,0.45926487305797653,3.7893141341417205
+miniwob/enter-text-v1,v1_repro_classical_seed0,gnn_dqn,0,0.7309417040358744,0.4890695067264574,2.802690582959641
+miniwob/enter-text-v1,v1_repro_classical_seed0,gnn_matched_dqn,0,0.7154331612162937,0.46156052782558804,2.8686173264486516

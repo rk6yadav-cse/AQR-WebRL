@@ -1,0 +1,13 @@
+# Stage 5 - RQ6 screening: entanglement x encoding at 4 qubits, 2 layers.
+extends: ../base.yaml
+name: circuit_structure
+hparams_file: configs/aqr/selected/stage2_hparams.yaml
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/click-checkboxes-v1
+methods: [vqqn_dqn]
+seeds: [0, 1, 2]
+tuning:
+  grid:
+    quantum.entanglement: [none, linear, ring]
+    quantum.encoding: [angle, reupload]

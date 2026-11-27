@@ -1,0 +1,25 @@
+# Stage 5 - RQ3: does learned routing beat random routing at equal quantum use?
+# Each trained model is evaluated at several hard-gate budgets; C2 is evaluated with its
+# random rate set to the same budgets, and the shortlist variant reports candidate recall.
+extends: ../base.yaml
+name: gate_study
+hparams_file: configs/aqr/selected/stage2_hparams.yaml
+tasks:
+  - miniwob/click-checkboxes-v1
+  - miniwob/form-sequence-2-v1
+  - miniwob/click-option-v1
+  - miniwob/click-link-v1
+methods:
+  - aqr_dqn
+  - aqr_classical_dqn
+  - aqr_random_gate_dqn
+  - aqr_shortlist_dqn
+  - residual_vqqn_dqn     # always-on reference (100% quantum use)
+seeds: [0, 1, 2, 3, 4]
+gate_budget_eval: [0.05, 0.1, 0.25, 0.5, 0.75, 1.0]
+gate_eval_episodes: 50
+shortlist_recall_eval: true
+secondary_contrasts:
+  - {treatment: aqr_dqn, control: aqr_random_gate_dqn, metric: macro_success}
+  - {treatment: aqr_dqn, control: residual_vqqn_dqn, metric: macro_success}
+  - {treatment: aqr_shortlist_dqn, control: aqr_dqn, metric: macro_success}

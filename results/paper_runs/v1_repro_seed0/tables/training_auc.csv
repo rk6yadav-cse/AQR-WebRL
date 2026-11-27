@@ -1,0 +1,5 @@
+config_name,task_id,algorithm,seed,evaluation_auc,checkpoint_count,first_checkpoint,last_checkpoint
+v1_repro_classical_seed0,miniwob/click-button-v1,gnn_dqn,0,0.6339999999999999,20,500,10000
+v1_repro_classical_seed0,miniwob/click-button-v1,gnn_matched_dqn,0,0.554,20,500,10000
+v1_repro_classical_seed0,miniwob/enter-text-v1,gnn_dqn,0,0.653,20,500,10000
+v1_repro_classical_seed0,miniwob/enter-text-v1,gnn_matched_dqn,0,0.606,20,500,10000

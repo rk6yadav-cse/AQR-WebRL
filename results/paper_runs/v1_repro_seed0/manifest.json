@@ -1,0 +1,143 @@
+{
+  "artifact_isolation": true,
+  "config_paths": [
+    "results\\aqr\\v1_repro_classical_seed0.yaml"
+  ],
+  "device": "cuda",
+  "finished_at": "2026-09-25 07:39:04",
+  "paper_root": "results\\paper_runs\\v1_repro_seed0",
+  "resume_events": [
+    {
+      "resumed_at": "2026-09-25 07:39:04"
+    }
+  ],
+  "runs": [
+    {
+      "checkpoint_dir": "checkpoints\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0",
+      "config_name": "v1_repro_classical_seed0",
+      "eval_result": {
+        "episodes": 50,
+        "log_path": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_dqn\\click_button_v1_seed0_eval.jsonl",
+        "mean_steps": 2.08,
+        "method": "gnn_dqn",
+        "seed": 0,
+        "success_rate": 0.88,
+        "task_id": "miniwob/click-button-v1"
+      },
+      "method": "gnn_dqn",
+      "output_dir": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0",
+      "run_id": "v1_repro_seed0_v1_repro_classical_seed0_gnn_dqn_click_button_v1_seed0",
+      "seed": 0,
+      "task_id": "miniwob/click-button-v1",
+      "train_result": {
+        "checkpoint_path": "checkpoints\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_dqn\\click_button_v1_seed0.pt",
+        "episodes": 2852,
+        "interactions": 10000,
+        "log_path": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_dqn\\click_button_v1_seed0_train.jsonl",
+        "method": "gnn_dqn",
+        "seed": 0,
+        "success_rate": 0.6532258064516129,
+        "task_id": "miniwob/click-button-v1"
+      }
+    },
+    {
+      "checkpoint_dir": "checkpoints\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0",
+      "config_name": "v1_repro_classical_seed0",
+      "eval_result": {
+        "episodes": 50,
+        "log_path": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_matched_dqn\\click_button_v1_seed0_eval.jsonl",
+        "mean_steps": 4.02,
+        "method": "gnn_matched_dqn",
+        "seed": 0,
+        "success_rate": 0.58,
+        "task_id": "miniwob/click-button-v1"
+      },
+      "method": "gnn_matched_dqn",
+      "output_dir": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0",
+      "run_id": "v1_repro_seed0_v1_repro_classical_seed0_gnn_matched_dqn_click_button_v1_seed0",
+      "seed": 0,
+      "task_id": "miniwob/click-button-v1",
+      "train_result": {
+        "checkpoint_path": "checkpoints\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_matched_dqn\\click_button_v1_seed0.pt",
+        "episodes": 2639,
+        "interactions": 10000,
+        "log_path": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_matched_dqn\\click_button_v1_seed0_train.jsonl",
+        "method": "gnn_matched_dqn",
+        "seed": 0,
+        "success_rate": 0.5937855248200076,
+        "task_id": "miniwob/click-button-v1"
+      }
+    },
+    {
+      "checkpoint_dir": "checkpoints\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0",
+      "config_name": "v1_repro_classical_seed0",
+      "eval_result": {
+        "episodes": 50,
+        "log_path": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_dqn\\enter_text_v1_seed0_eval.jsonl",
+        "mean_steps": 2,
+        "method": "gnn_dqn",
+        "seed": 0,
+        "success_rate": 1.0,
+        "task_id": "miniwob/enter-text-v1"
+      },
+      "method": "gnn_dqn",
+      "output_dir": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0",
+      "run_id": "v1_repro_seed0_v1_repro_classical_seed0_gnn_dqn_enter_text_v1_seed0",
+      "seed": 0,
+      "task_id": "miniwob/enter-text-v1",
+      "train_result": {
+        "checkpoint_path": "checkpoints\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_dqn\\enter_text_v1_seed0.pt",
+        "episodes": 3568,
+        "interactions": 10000,
+        "log_path": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_dqn\\enter_text_v1_seed0_train.jsonl",
+        "method": "gnn_dqn",
+        "seed": 0,
+        "success_rate": 0.7309417040358744,
+        "task_id": "miniwob/enter-text-v1"
+      }
+    },
+    {
+      "checkpoint_dir": "checkpoints\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0",
+      "config_name": "v1_repro_classical_seed0",
+      "eval_result": {
+        "episodes": 50,
+        "log_path": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_matched_dqn\\enter_text_v1_seed0_eval.jsonl",
+        "mean_steps": 3.8,
+        "method": "gnn_matched_dqn",
+        "seed": 0,
+        "success_rate": 0.82,
+        "task_id": "miniwob/enter-text-v1"
+      },
+      "method": "gnn_matched_dqn",
+      "output_dir": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0",
+      "run_id": "v1_repro_seed0_v1_repro_classical_seed0_gnn_matched_dqn_enter_text_v1_seed0",
+      "seed": 0,
+      "task_id": "miniwob/enter-text-v1",
+      "train_result": {
+        "checkpoint_path": "checkpoints\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_matched_dqn\\enter_text_v1_seed0.pt",
+        "episodes": 3486,
+        "interactions": 10000,
+        "log_path": "results\\paper_artifacts\\v1_repro_seed0\\v1_repro_classical_seed0\\gnn_matched_dqn\\enter_text_v1_seed0_train.jsonl",
+        "method": "gnn_matched_dqn",
+        "seed": 0,
+        "success_rate": 0.7154331612162937,
+        "task_id": "miniwob/enter-text-v1"
+      }
+    }
+  ],
+  "started_at": "2026-09-24 22:54:23",
+  "suite_id": "v1_repro_seed0",
+  "tables": {
+    "benchmark_complexity": "results\\paper_runs\\v1_repro_seed0\\tables\\benchmark_complexity.csv",
+    "interactions_to_success": "results\\paper_runs\\v1_repro_seed0\\tables\\interactions_to_success.csv",
+    "model_cost": "results\\paper_runs\\v1_repro_seed0\\tables\\model_cost.csv",
+    "noise_robustness": "results\\paper_runs\\v1_repro_seed0\\tables\\noise_robustness.csv",
+    "online_training_summary": "results\\paper_runs\\v1_repro_seed0\\tables\\online_training_summary.csv",
+    "statistical_comparison": "results\\paper_runs\\v1_repro_seed0\\tables\\statistical_comparison.csv",
+    "steps_to_success": "results\\paper_runs\\v1_repro_seed0\\tables\\steps_to_success.csv",
+    "success_at_budget": "results\\paper_runs\\v1_repro_seed0\\tables\\success_at_budget.csv",
+    "success_rate": "results\\paper_runs\\v1_repro_seed0\\tables\\success_rate_table.csv",
+    "training_auc": "results\\paper_runs\\v1_repro_seed0\\tables\\training_auc.csv",
+    "training_dynamics": "results\\paper_runs\\v1_repro_seed0\\tables\\training_dynamics.csv"
+  }
+}

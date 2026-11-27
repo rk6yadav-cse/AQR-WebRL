@@ -1,0 +1,24 @@
+# Smoke test of multi-task training with a held-out task (RQ4 code path).
+extends: base.yaml
+name: smoke_multitask
+training_mode: multi_task
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/enter-text-v1
+heldout_tasks:
+  - miniwob/click-dialog-2-v1
+methods: [gnn_dqn, aqr_dqn]
+seeds: [0]
+train_interactions: 240
+eval_interval: 120
+checkpoint_eval_episodes: 2
+eval_episodes: 3
+perturbation_eval: [combined]
+perturbation_eval_episodes: 2
+recovery_interval: 120
+dqn:
+  batch_size: 16
+  learning_starts: 48
+  target_update_interval: 60
+gate:
+  warmup_updates: 20

@@ -1,0 +1,74 @@
+# AQR-WebRL 2.0 frozen protocol. Every study config `extends` this file.
+# Change protocol settings here only BEFORE the primary study starts (plan section 6).
+
+render_mode: headless
+train_interactions: 10000
+
+# Evaluation protocol: frozen, disjoint instance ranges shared by all methods/seeds.
+eval_episodes: 100               # final test episodes per trained seed and task
+eval_interval: 500               # validation checkpoints -> learning curves / AUC
+checkpoint_eval_episodes: 20
+random_eval_episodes: 100
+
+# Accounting
+shots_per_circuit_call: 1000     # projected QPU shots per analytic circuit evaluation
+recovery_interval: 1000
+keep_recovery_checkpoint: false
+log_interval: 10
+
+dqn:
+  gamma: 0.99
+  replay_capacity: 50000
+  batch_size: 64
+  learning_starts: 500
+  learning_rate: 0.0003
+  encoder_learning_rate: 0.0001
+  branch_learning_rate: 0.001    # circuit params (VQQN) == Fourier params (B3/C1)
+  gate_learning_rate: null       # null -> learning_rate
+  train_every: 4
+  gradient_steps_per_train: 4    # ~1 gradient update per interaction, for EVERY method
+  target_update_interval: 500
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay_fraction: 0.6
+  grad_clip_norm: 1.0
+  n_step: 3
+  success_replay_fraction: 0.35
+  success_priority_boost: 2.0
+  priority_alpha: 0.6
+  priority_beta_start: 0.4
+  priority_beta_end: 1.0
+  reward_shaping_lambda: 0.1     # potential-based, Phi(terminal)=0; ablated in ablations/reward_sparse.yaml
+
+model:
+  hidden_dim: 128
+  head_norm: none
+  gnn_layers: 2
+  gnn_dim: 96
+  projection_dim: 64
+  matched_target: vqqn_branch
+  matched_hidden_dim: null
+  fourier_features: null
+  residual_scale_init: 0.1
+
+quantum:
+  qubits: 4
+  layers: 2
+  encoding: reupload
+  entanglement: ring
+  observables: z_zz
+
+gate:
+  hidden_dim: 16
+  init_bias: 2.0
+  detach_features: true
+  use_classical_margin: true
+  compute_cost_weight: 0.01
+  budget: null
+  budget_weight: 0.0
+  binarize_weight: 0.01
+  warmup_updates: 500
+  random_rate: 0.5
+  threshold: 0.5
+  calibration_states: 2000
+  shortlist_k: 0

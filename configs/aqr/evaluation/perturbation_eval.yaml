@@ -1,0 +1,6 @@
+# Stage 5 - RQ4 Level-2 overlay: semantics-preserving interface variants of the SAME
+# tasks. Use with `python -m aqr_webrl.evaluate_suite --stages perturbation`.
+extends: ../base.yaml
+name: perturbation_eval
+perturbation_eval: [shuffle_order, geometry_shift, paraphrase, distractors, combined]
+perturbation_eval_episodes: 50

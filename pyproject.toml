@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hvqqn"
+version = "0.4.0"
+description = "AQR-WebRL and VQ-WebRL experiments for MiniWoB++ web interaction."
+requires-python = ">=3.11"
+dependencies = [
+    "gymnasium>=1.2.3",
+    "matplotlib>=3.8",
+    "miniwob>=1.0.1",
+    "numpy>=1.18.0",
+    "pandas>=2.0",
+    "pennylane>=0.35",
+    "pyyaml>=6.0",
+    "scipy>=1.11",
+    "selenium>=4.5.0",
+    "torch>=2.0",
+]
+
+[project.scripts]
+hvqqn-random = "hvqqn.training.random_baseline:main"
+hvqqn-train = "hvqqn.training.train_dqn:main"
+hvqqn-eval = "hvqqn.training.evaluate:main"
+hvqqn-noise-eval = "hvqqn.training.noise_eval:main"
+hvqqn-run-experiment = "hvqqn.training.run_experiment:main"
+hvqqn-rule-sanity = "hvqqn.training.rule_based:main"
+hvqqn-rank-actions = "hvqqn.analysis.action_ranking:main"
+hvqqn-aggregate = "hvqqn.analysis.aggregate_results:main"
+hvqqn-plot = "hvqqn.analysis.plots:main"
+aqr-run = "aqr_webrl.run:main"
+aqr-audit = "aqr_webrl.audit:main"
+aqr-tables = "aqr_webrl.tables:main"
+aqr-select-hparams = "aqr_webrl.select_hparams:main"
+aqr-evaluate-suite = "aqr_webrl.evaluate_suite:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

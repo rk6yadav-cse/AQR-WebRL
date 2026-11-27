@@ -1,0 +1,7 @@
+task_id,task_split,base_method,method,mean_auc,std_auc,median_auc,iqr_auc,ci95_low,ci95_high,seeds
+miniwob/click-checkboxes-v1,train,aqr_dqn,aqr_dqn@t00,0.041,0.02528586561698057,0.05,0.012500000000000004,0.02,0.05800000000000001,5
+miniwob/click-checkboxes-v1,train,aqr_dqn,aqr_dqn@t01,0.0415,0.018079684731764547,0.0425,0.0175,0.026500000000000003,0.05450000000000001,5
+miniwob/click-checkboxes-v1,train,aqr_dqn,aqr_dqn@t02,0.045000000000000005,0.013346347815039138,0.0425,0.012500000000000004,0.035500000000000004,0.05600000000000001,5
+miniwob/form-sequence-2-v1,train,aqr_dqn,aqr_dqn@t00,0.0,0.0,0.0,0.0,0.0,0.0,5
+miniwob/form-sequence-2-v1,train,aqr_dqn,aqr_dqn@t01,0.006500000000000001,0.00945383520059452,0.0025,0.0075000000000000015,0.0005,0.015,5
+miniwob/form-sequence-2-v1,train,aqr_dqn,aqr_dqn@t02,0.0,0.0,0.0,0.0,0.0,0.0,5

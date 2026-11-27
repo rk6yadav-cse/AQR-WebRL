@@ -1,0 +1,5 @@
+config_name,task_id,algorithm,seed,interactions_to_50pct,interactions_to_70pct,interactions_to_80pct
+v1_repro_classical_seed0,miniwob/click-button-v1,gnn_dqn,0,500,1000,9000.0
+v1_repro_classical_seed0,miniwob/click-button-v1,gnn_matched_dqn,0,1000,1000,
+v1_repro_classical_seed0,miniwob/enter-text-v1,gnn_dqn,0,1000,5000,5000.0
+v1_repro_classical_seed0,miniwob/enter-text-v1,gnn_matched_dqn,0,1000,1000,9500.0

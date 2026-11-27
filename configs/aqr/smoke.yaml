@@ -1,0 +1,45 @@
+# Small end-to-end smoke test: every method, every evaluation stage, tiny budgets.
+# Verifies the code path only; the numbers are NOT meaningful results.
+extends: base.yaml
+name: smoke
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/enter-text-v1
+methods:
+  - random
+  - mlp_dqn
+  - gnn_dqn
+  - gnn_matched_dqn
+  - fourier_dqn
+  - vqqn_dqn
+  - residual_vqqn_dqn
+  - residual_fourier_dqn
+  - aqr_dqn
+  - aqr_classical_dqn
+  - aqr_random_gate_dqn
+  - aqr_shortlist_dqn
+seeds: [0]
+train_interactions: 240
+eval_interval: 120
+checkpoint_eval_episodes: 2
+eval_episodes: 3
+random_eval_episodes: 3
+perturbation_eval: [shuffle_order, paraphrase, distractors]
+perturbation_eval_episodes: 2
+noise_eval: [ideal, shots_100, high]
+noise_eval_episodes: 2
+gate_budget_eval: [0.25, 1.0]
+gate_eval_episodes: 2
+shortlist_recall_eval: true
+recovery_interval: 120
+log_interval: 5
+dqn:
+  batch_size: 16
+  learning_starts: 48
+  target_update_interval: 60
+gate:
+  warmup_updates: 20
+primary_contrast: {treatment: aqr_dqn, control: aqr_classical_dqn, metric: macro_success}
+secondary_contrasts:
+  - {treatment: vqqn_dqn, control: fourier_dqn, metric: macro_success}
+  - {treatment: aqr_dqn, control: gnn_matched_dqn, metric: macro_success}

@@ -1,0 +1,101 @@
+run_id,method,base_method,seed,status,train_tasks,train_seconds,eval_seconds,interactions,failures,overrides
+aqr_classical_dqn__click_checkboxes_v1__s0,aqr_classical_dqn,aqr_classical_dqn,0,complete,miniwob/click-checkboxes-v1,829.9688129001879,497.8994647999061,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_checkboxes_v1__s1,aqr_classical_dqn,aqr_classical_dqn,1,complete,miniwob/click-checkboxes-v1,849.760870999773,487.14483570010634,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_checkboxes_v1__s2,aqr_classical_dqn,aqr_classical_dqn,2,complete,miniwob/click-checkboxes-v1,836.1606178000802,482.739006699936,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_checkboxes_v1__s3,aqr_classical_dqn,aqr_classical_dqn,3,complete,miniwob/click-checkboxes-v1,841.1316185999312,482.6227273000404,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_checkboxes_v1__s4,aqr_classical_dqn,aqr_classical_dqn,4,complete,miniwob/click-checkboxes-v1,834.0261598999496,470.90044770005625,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_link_v1__s0,aqr_classical_dqn,aqr_classical_dqn,0,complete,miniwob/click-link-v1,922.6119794002152,62.539256499905605,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_link_v1__s1,aqr_classical_dqn,aqr_classical_dqn,1,complete,miniwob/click-link-v1,897.0369216999388,65.84564900008263,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_link_v1__s2,aqr_classical_dqn,aqr_classical_dqn,2,complete,miniwob/click-link-v1,898.5229501999565,65.34316799993394,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_link_v1__s3,aqr_classical_dqn,aqr_classical_dqn,3,complete,miniwob/click-link-v1,900.3104102001525,65.62400399998296,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_link_v1__s4,aqr_classical_dqn,aqr_classical_dqn,4,complete,miniwob/click-link-v1,806.5113042000448,58.042025300033856,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_option_v1__s0,aqr_classical_dqn,aqr_classical_dqn,0,complete,miniwob/click-option-v1,837.4724681000807,493.4275154999341,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_option_v1__s1,aqr_classical_dqn,aqr_classical_dqn,1,complete,miniwob/click-option-v1,827.2170913998852,496.95281569991494,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_option_v1__s2,aqr_classical_dqn,aqr_classical_dqn,2,complete,miniwob/click-option-v1,827.3117529000738,456.709741099854,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_option_v1__s3,aqr_classical_dqn,aqr_classical_dqn,3,complete,miniwob/click-option-v1,842.6800588998012,501.88857630005805,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__click_option_v1__s4,aqr_classical_dqn,aqr_classical_dqn,4,complete,miniwob/click-option-v1,842.0619657000061,489.22660689998884,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__form_sequence_2_v1__s0,aqr_classical_dqn,aqr_classical_dqn,0,complete,miniwob/form-sequence-2-v1,866.2081124999677,639.1637102999957,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__form_sequence_2_v1__s1,aqr_classical_dqn,aqr_classical_dqn,1,complete,miniwob/form-sequence-2-v1,864.4286882000742,648.9771252999199,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__form_sequence_2_v1__s2,aqr_classical_dqn,aqr_classical_dqn,2,complete,miniwob/form-sequence-2-v1,853.3463820001343,614.9916857999633,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__form_sequence_2_v1__s3,aqr_classical_dqn,aqr_classical_dqn,3,complete,miniwob/form-sequence-2-v1,869.0583855000441,658.0164863998652,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_classical_dqn__form_sequence_2_v1__s4,aqr_classical_dqn,aqr_classical_dqn,4,complete,miniwob/form-sequence-2-v1,871.8182581000146,671.4191896000993,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_checkboxes_v1__s0,aqr_dqn,aqr_dqn,0,complete,miniwob/click-checkboxes-v1,1210.3149400000111,495.0711698998348,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_checkboxes_v1__s1,aqr_dqn,aqr_dqn,1,complete,miniwob/click-checkboxes-v1,1223.025051200122,487.3841378998477,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_checkboxes_v1__s2,aqr_dqn,aqr_dqn,2,complete,miniwob/click-checkboxes-v1,1220.87493060017,499.07879259990295,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_checkboxes_v1__s3,aqr_dqn,aqr_dqn,3,complete,miniwob/click-checkboxes-v1,1223.6568774000043,503.12338589993306,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_checkboxes_v1__s4,aqr_dqn,aqr_dqn,4,complete,miniwob/click-checkboxes-v1,1216.3754102000385,530.6928799998132,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_link_v1__s0,aqr_dqn,aqr_dqn,0,complete,miniwob/click-link-v1,1136.8709801001824,65.34661829995457,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_link_v1__s1,aqr_dqn,aqr_dqn,1,complete,miniwob/click-link-v1,1128.8333857999532,65.45544570009224,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_link_v1__s2,aqr_dqn,aqr_dqn,2,complete,miniwob/click-link-v1,1133.725516700244,65.36012289987411,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_link_v1__s3,aqr_dqn,aqr_dqn,3,complete,miniwob/click-link-v1,1144.7654558001668,65.47106540005188,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_link_v1__s4,aqr_dqn,aqr_dqn,4,complete,miniwob/click-link-v1,1147.983772699954,65.42492580006365,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_option_v1__s0,aqr_dqn,aqr_dqn,0,complete,miniwob/click-option-v1,1220.0803501999471,503.84990809991723,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_option_v1__s1,aqr_dqn,aqr_dqn,1,complete,miniwob/click-option-v1,1225.0744182999479,515.1808225000277,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_option_v1__s2,aqr_dqn,aqr_dqn,2,complete,miniwob/click-option-v1,1212.480599599774,524.3646016002749,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_option_v1__s3,aqr_dqn,aqr_dqn,3,complete,miniwob/click-option-v1,1228.0891563001787,521.1179989998927,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__click_option_v1__s4,aqr_dqn,aqr_dqn,4,complete,miniwob/click-option-v1,1237.9323822999722,535.2841078001074,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__form_sequence_2_v1__s0,aqr_dqn,aqr_dqn,0,complete,miniwob/form-sequence-2-v1,1265.5944556998438,662.3524379000883,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__form_sequence_2_v1__s1,aqr_dqn,aqr_dqn,1,complete,miniwob/form-sequence-2-v1,1301.4184019000386,666.2099064998911,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__form_sequence_2_v1__s2,aqr_dqn,aqr_dqn,2,complete,miniwob/form-sequence-2-v1,1282.897880900011,660.463093600003,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__form_sequence_2_v1__s3,aqr_dqn,aqr_dqn,3,complete,miniwob/form-sequence-2-v1,1292.0964452997432,692.2434209000203,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_dqn__form_sequence_2_v1__s4,aqr_dqn,aqr_dqn,4,complete,miniwob/form-sequence-2-v1,1292.8161806002026,688.946231999842,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0003}}"
+aqr_random_gate_dqn__click_checkboxes_v1__s0,aqr_random_gate_dqn,aqr_random_gate_dqn,0,complete,miniwob/click-checkboxes-v1,1168.21453320008,509.17316219984787,10000,0,{}
+aqr_random_gate_dqn__click_checkboxes_v1__s1,aqr_random_gate_dqn,aqr_random_gate_dqn,1,complete,miniwob/click-checkboxes-v1,1185.9712733000633,509.0493506999337,10000,0,{}
+aqr_random_gate_dqn__click_checkboxes_v1__s2,aqr_random_gate_dqn,aqr_random_gate_dqn,2,complete,miniwob/click-checkboxes-v1,1194.785288000072,525.4880031001521,10000,0,{}
+aqr_random_gate_dqn__click_checkboxes_v1__s3,aqr_random_gate_dqn,aqr_random_gate_dqn,3,complete,miniwob/click-checkboxes-v1,1200.5538017000072,476.4938111999072,10000,0,{}
+aqr_random_gate_dqn__click_checkboxes_v1__s4,aqr_random_gate_dqn,aqr_random_gate_dqn,4,complete,miniwob/click-checkboxes-v1,1201.3919090999989,510.918307099957,10000,0,{}
+aqr_random_gate_dqn__click_link_v1__s0,aqr_random_gate_dqn,aqr_random_gate_dqn,0,complete,miniwob/click-link-v1,1104.9381547998055,64.05556440004148,10000,0,{}
+aqr_random_gate_dqn__click_link_v1__s1,aqr_random_gate_dqn,aqr_random_gate_dqn,1,complete,miniwob/click-link-v1,1113.2787403000984,64.4626020998694,10000,0,{}
+aqr_random_gate_dqn__click_link_v1__s2,aqr_random_gate_dqn,aqr_random_gate_dqn,2,complete,miniwob/click-link-v1,1108.7099309997866,63.986544700106606,10000,0,{}
+aqr_random_gate_dqn__click_link_v1__s3,aqr_random_gate_dqn,aqr_random_gate_dqn,3,complete,miniwob/click-link-v1,1115.2491132000578,64.66486069990788,10000,0,{}
+aqr_random_gate_dqn__click_link_v1__s4,aqr_random_gate_dqn,aqr_random_gate_dqn,4,complete,miniwob/click-link-v1,988.0405570999719,61.26212650007801,10000,0,{}
+aqr_random_gate_dqn__click_option_v1__s0,aqr_random_gate_dqn,aqr_random_gate_dqn,0,complete,miniwob/click-option-v1,1198.817855899979,535.943226600124,10000,0,{}
+aqr_random_gate_dqn__click_option_v1__s1,aqr_random_gate_dqn,aqr_random_gate_dqn,1,complete,miniwob/click-option-v1,1211.7000612998963,538.2460933999973,10000,0,{}
+aqr_random_gate_dqn__click_option_v1__s2,aqr_random_gate_dqn,aqr_random_gate_dqn,2,complete,miniwob/click-option-v1,1216.1072915002005,526.5136607999448,10000,0,{}
+aqr_random_gate_dqn__click_option_v1__s3,aqr_random_gate_dqn,aqr_random_gate_dqn,3,complete,miniwob/click-option-v1,1217.5768048001337,535.9129765999969,10000,0,{}
+aqr_random_gate_dqn__click_option_v1__s4,aqr_random_gate_dqn,aqr_random_gate_dqn,4,complete,miniwob/click-option-v1,1156.665273000137,493.45896479993826,10000,0,{}
+aqr_random_gate_dqn__form_sequence_2_v1__s0,aqr_random_gate_dqn,aqr_random_gate_dqn,0,complete,miniwob/form-sequence-2-v1,1211.4886676997994,688.2276549000526,10000,0,{}
+aqr_random_gate_dqn__form_sequence_2_v1__s1,aqr_random_gate_dqn,aqr_random_gate_dqn,1,complete,miniwob/form-sequence-2-v1,1239.4848115999484,708.2466666001128,10000,0,{}
+aqr_random_gate_dqn__form_sequence_2_v1__s2,aqr_random_gate_dqn,aqr_random_gate_dqn,2,complete,miniwob/form-sequence-2-v1,1227.4907286000089,698.7867717998452,10000,0,{}
+aqr_random_gate_dqn__form_sequence_2_v1__s3,aqr_random_gate_dqn,aqr_random_gate_dqn,3,complete,miniwob/form-sequence-2-v1,1247.441919399891,705.0554046001052,10000,0,{}
+aqr_random_gate_dqn__form_sequence_2_v1__s4,aqr_random_gate_dqn,aqr_random_gate_dqn,4,complete,miniwob/form-sequence-2-v1,1244.4645262998529,703.6960629001842,10000,0,{}
+aqr_shortlist_dqn__click_checkboxes_v1__s0,aqr_shortlist_dqn,aqr_shortlist_dqn,0,complete,miniwob/click-checkboxes-v1,1196.292803300079,524.1645149000688,10000,0,{}
+aqr_shortlist_dqn__click_checkboxes_v1__s1,aqr_shortlist_dqn,aqr_shortlist_dqn,1,complete,miniwob/click-checkboxes-v1,1223.7518216999015,541.511237600178,10000,0,{}
+aqr_shortlist_dqn__click_checkboxes_v1__s2,aqr_shortlist_dqn,aqr_shortlist_dqn,2,complete,miniwob/click-checkboxes-v1,1230.2823443001253,547.9309403999941,10000,0,{}
+aqr_shortlist_dqn__click_checkboxes_v1__s3,aqr_shortlist_dqn,aqr_shortlist_dqn,3,complete,miniwob/click-checkboxes-v1,1279.3318546002847,525.2836076997919,10000,0,{}
+aqr_shortlist_dqn__click_checkboxes_v1__s4,aqr_shortlist_dqn,aqr_shortlist_dqn,4,complete,miniwob/click-checkboxes-v1,1232.5451110001886,522.7055251998827,10000,0,{}
+aqr_shortlist_dqn__click_link_v1__s0,aqr_shortlist_dqn,aqr_shortlist_dqn,0,complete,miniwob/click-link-v1,1137.2776595001342,69.45159850007622,10000,0,{}
+aqr_shortlist_dqn__click_link_v1__s1,aqr_shortlist_dqn,aqr_shortlist_dqn,1,complete,miniwob/click-link-v1,1135.5121838997002,69.57422150037019,10000,0,{}
+aqr_shortlist_dqn__click_link_v1__s2,aqr_shortlist_dqn,aqr_shortlist_dqn,2,complete,miniwob/click-link-v1,1137.2049035000382,69.19111630000407,10000,0,{}
+aqr_shortlist_dqn__click_link_v1__s3,aqr_shortlist_dqn,aqr_shortlist_dqn,3,complete,miniwob/click-link-v1,1163.2693090001703,67.84644769976148,10000,0,{}
+aqr_shortlist_dqn__click_link_v1__s4,aqr_shortlist_dqn,aqr_shortlist_dqn,4,complete,miniwob/click-link-v1,1094.839972599817,64.58200190012576,10000,0,{}
+aqr_shortlist_dqn__click_option_v1__s0,aqr_shortlist_dqn,aqr_shortlist_dqn,0,complete,miniwob/click-option-v1,1223.175675900071,534.3246821999783,10000,0,{}
+aqr_shortlist_dqn__click_option_v1__s1,aqr_shortlist_dqn,aqr_shortlist_dqn,1,complete,miniwob/click-option-v1,1236.0417558000772,554.6466930998722,10000,0,{}
+aqr_shortlist_dqn__click_option_v1__s2,aqr_shortlist_dqn,aqr_shortlist_dqn,2,complete,miniwob/click-option-v1,1243.958692599961,543.9083001999534,10000,0,{}
+aqr_shortlist_dqn__click_option_v1__s3,aqr_shortlist_dqn,aqr_shortlist_dqn,3,complete,miniwob/click-option-v1,1247.9007378001697,562.7199265001691,10000,0,{}
+aqr_shortlist_dqn__click_option_v1__s4,aqr_shortlist_dqn,aqr_shortlist_dqn,4,complete,miniwob/click-option-v1,1203.0395741999964,547.9819859000854,10000,0,{}
+aqr_shortlist_dqn__form_sequence_2_v1__s0,aqr_shortlist_dqn,aqr_shortlist_dqn,0,complete,miniwob/form-sequence-2-v1,1239.1392623999855,707.3750784000149,10000,0,{}
+aqr_shortlist_dqn__form_sequence_2_v1__s1,aqr_shortlist_dqn,aqr_shortlist_dqn,1,complete,miniwob/form-sequence-2-v1,1232.5841561000561,711.7305230999482,10000,0,{}
+aqr_shortlist_dqn__form_sequence_2_v1__s2,aqr_shortlist_dqn,aqr_shortlist_dqn,2,complete,miniwob/form-sequence-2-v1,1238.7161502998206,722.1097238000948,10000,0,{}
+aqr_shortlist_dqn__form_sequence_2_v1__s3,aqr_shortlist_dqn,aqr_shortlist_dqn,3,complete,miniwob/form-sequence-2-v1,1254.6357040001312,716.0504000998917,10000,0,{}
+aqr_shortlist_dqn__form_sequence_2_v1__s4,aqr_shortlist_dqn,aqr_shortlist_dqn,4,complete,miniwob/form-sequence-2-v1,1267.1394938000594,710.1670873999828,10000,0,{}
+residual_vqqn_dqn__click_checkboxes_v1__s0,residual_vqqn_dqn,residual_vqqn_dqn,0,complete,miniwob/click-checkboxes-v1,1169.593462100136,311.07392539986176,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_checkboxes_v1__s1,residual_vqqn_dqn,residual_vqqn_dqn,1,complete,miniwob/click-checkboxes-v1,1185.752259299974,317.2125854998012,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_checkboxes_v1__s2,residual_vqqn_dqn,residual_vqqn_dqn,2,complete,miniwob/click-checkboxes-v1,1165.4352645000326,321.88805879984284,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_checkboxes_v1__s3,residual_vqqn_dqn,residual_vqqn_dqn,3,complete,miniwob/click-checkboxes-v1,1172.3994018000667,324.863634099951,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_checkboxes_v1__s4,residual_vqqn_dqn,residual_vqqn_dqn,4,complete,miniwob/click-checkboxes-v1,1186.7356977000018,326.2516862002085,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_link_v1__s0,residual_vqqn_dqn,residual_vqqn_dqn,0,complete,miniwob/click-link-v1,1105.5837044002255,39.53440329973819,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_link_v1__s1,residual_vqqn_dqn,residual_vqqn_dqn,1,complete,miniwob/click-link-v1,1109.9763691000408,39.73510370001895,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_link_v1__s2,residual_vqqn_dqn,residual_vqqn_dqn,2,complete,miniwob/click-link-v1,1125.135292999912,40.475686200137716,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_link_v1__s3,residual_vqqn_dqn,residual_vqqn_dqn,3,complete,miniwob/click-link-v1,1123.5653471999685,40.305535500112455,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_link_v1__s4,residual_vqqn_dqn,residual_vqqn_dqn,4,complete,miniwob/click-link-v1,1122.378182699962,40.560387099918444,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_option_v1__s0,residual_vqqn_dqn,residual_vqqn_dqn,0,complete,miniwob/click-option-v1,1188.7728986999718,293.0892603000975,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_option_v1__s1,residual_vqqn_dqn,residual_vqqn_dqn,1,complete,miniwob/click-option-v1,1200.7382490000455,303.9891514998744,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_option_v1__s2,residual_vqqn_dqn,residual_vqqn_dqn,2,complete,miniwob/click-option-v1,1202.8338031001622,319.0897716000327,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_option_v1__s3,residual_vqqn_dqn,residual_vqqn_dqn,3,complete,miniwob/click-option-v1,1220.3653437000467,322.5022499000188,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__click_option_v1__s4,residual_vqqn_dqn,residual_vqqn_dqn,4,complete,miniwob/click-option-v1,1205.5053864000365,317.6864042999223,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__form_sequence_2_v1__s0,residual_vqqn_dqn,residual_vqqn_dqn,0,complete,miniwob/form-sequence-2-v1,1235.2318102999707,427.68175069999415,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__form_sequence_2_v1__s1,residual_vqqn_dqn,residual_vqqn_dqn,1,complete,miniwob/form-sequence-2-v1,1236.2061556999688,429.60729779984104,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__form_sequence_2_v1__s2,residual_vqqn_dqn,residual_vqqn_dqn,2,complete,miniwob/form-sequence-2-v1,1251.7333003998501,432.738352200191,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__form_sequence_2_v1__s3,residual_vqqn_dqn,residual_vqqn_dqn,3,complete,miniwob/form-sequence-2-v1,1256.3347934002522,437.47607309994055,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"
+residual_vqqn_dqn__form_sequence_2_v1__s4,residual_vqqn_dqn,residual_vqqn_dqn,4,complete,miniwob/form-sequence-2-v1,1277.3247429999756,438.06442759983474,10000,0,"{""dqn"": {""gamma"": 0.9, ""learning_rate"": 0.0001}}"

@@ -1,0 +1,2 @@
+treatment,control,metric,alternative,paired_seeds,treatment_mean,control_mean,mean_difference,ci95_low,ci95_high,p_value,min_attainable_p,cliffs_delta
+aqr_dqn,aqr_classical_dqn,heldout_macro_success,two-sided,5,0.271,0.327,-0.055999999999999994,-0.08399999999999999,-0.019999999999999997,0.125,0.0625,-0.72

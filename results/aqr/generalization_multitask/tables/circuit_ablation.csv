@@ -1,0 +1,3 @@
+base_method,method,qubits,circuit_layers,encoding,entanglement,observables,circuit_depth,cnot_gate_count,quantum_circuit_parameters,train_seconds,final_success,mean_core_gradient_norm,core_gradient_variance,saturation_rate,runs
+aqr_dqn,aqr_dqn,4.0,2.0,reupload,ring,z_zz,18.0,8.0,40.0,5022.586656280095,0.5006666666666667,0.0016887193046393697,1.1958410490500972e-05,0.004285409053874901,5
+vqqn_dqn,vqqn_dqn,4.0,2.0,reupload,ring,z_zz,18.0,8.0,40.0,4828.243519959948,0.5126666666666667,0.017153341380739005,8.949975613368238e-05,0.0003646006148538618,5

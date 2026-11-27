@@ -1,0 +1,13 @@
+task_id,avg_action_candidates,max_action_candidates,avg_training_episode_steps,avg_eval_candidates_per_episode,random_success
+miniwob/click-button-sequence-v1,2.0,2.0,2.0,180.6927777777778,
+miniwob/click-button-v1,8.920907715582452,16.0,2.3173978819969743,19.003444444444444,
+miniwob/click-checkboxes-v1,8.89406138386101,13.0,7.718838912767117,243.46755555555555,
+miniwob/click-dialog-2-v1,,,,115.68211111111111,
+miniwob/click-link-v1,3.99663840096911,11.0,1.0,4.600555555555555,
+miniwob/click-option-v1,9.01374591255904,13.0,7.704795930725445,256.9485555555556,
+miniwob/click-tab-2-v1,,,,20.170444444444446,
+miniwob/enter-text-v1,3.0,3.0,2.769547325102881,218.26166666666666,
+miniwob/form-sequence-2-v1,16.0,16.0,10.677701455502769,402.58866666666665,
+miniwob/login-user-v1,,,,279.59922222222224,
+miniwob/navigate-tree-v1,4.8796466451254314,8.0,2.1323703098028526,162.16511111111112,
+miniwob/use-autocomplete-nodelay-v1,,,,285.0748888888889,

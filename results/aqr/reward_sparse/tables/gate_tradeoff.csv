@@ -1,0 +1,4 @@
+task_id,base_method,method,budget,mean_success,ci95_low,ci95_high,measured_quantum_usage,branch_calls_per_episode_seed,mean_latency_ms,seeds
+miniwob/click-button-v1,aqr_dqn,aqr_dqn,default_threshold,0.938,0.9259999999999999,0.952,0.0005151983513652757,0.6,5.158900215591227,5
+miniwob/click-checkboxes-v1,aqr_dqn,aqr_dqn,default_threshold,0.10800000000000001,0.08800000000000001,0.126,2.3991171248980374e-05,0.2,5.754762032818204,5
+miniwob/enter-text-v1,aqr_dqn,aqr_dqn,default_threshold,0.96,0.9039999999999999,0.9960000000000001,0.027639579878385848,20.0,6.001055783349632,5

@@ -1,0 +1,7 @@
+task_id,task_split,base_method,method,mean_censored_steps,median_censored_steps,success_rate,mean_no_op_rate,mean_revisit_ratio,mean_latency_ms
+miniwob/click-checkboxes-v1,train,aqr_dqn,aqr_dqn@t00,10.002,11.0,0.1,0.0,0.0,12.498653410229599
+miniwob/click-checkboxes-v1,train,aqr_dqn,aqr_dqn@t01,9.906,11.0,0.11,0.0,0.0,13.172348186729748
+miniwob/click-checkboxes-v1,train,aqr_dqn,aqr_dqn@t02,9.874,11.0,0.114,0.0,0.0,12.468429898297403
+miniwob/form-sequence-2-v1,train,aqr_dqn,aqr_dqn@t00,13.0,13.0,0.0,0.22383333333333336,0.2826153846153846,10.625074182937775
+miniwob/form-sequence-2-v1,train,aqr_dqn,aqr_dqn@t01,13.0,13.0,0.0,0.2781666666666667,0.3627692307692308,12.640492526498079
+miniwob/form-sequence-2-v1,train,aqr_dqn,aqr_dqn@t02,13.0,13.0,0.0,0.23,0.28215384615384614,12.813929066779869

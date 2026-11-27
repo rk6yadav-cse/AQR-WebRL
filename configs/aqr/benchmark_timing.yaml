@@ -1,0 +1,10 @@
+# Timing calibration at the real base.yaml training settings (batch 64, 4 updates / 4 steps).
+extends: base.yaml
+name: benchmark_timing
+tasks: [miniwob/click-button-v1]
+methods: [gnn_dqn, fourier_dqn, vqqn_dqn, aqr_dqn]
+seeds: [0]
+train_interactions: 1500
+eval_interval: 500
+checkpoint_eval_episodes: 10
+eval_episodes: 20

@@ -1,0 +1,16 @@
+# Stage 5 - AQR trained with different pre-selected quantum-use budgets (L_gate term).
+# The grid expands aqr_dqn into one variant per budget (aqr_dqn@t00, @t01, ...).
+extends: ../base.yaml
+name: gate_training_budgets
+hparams_file: configs/aqr/selected/stage2_hparams.yaml
+tasks:
+  - miniwob/click-checkboxes-v1
+  - miniwob/form-sequence-2-v1
+methods: [aqr_dqn]
+seeds: [0, 1, 2, 3, 4]
+gate_budget_eval: [0.1, 0.25, 0.5, 1.0]
+gate_eval_episodes: 50
+tuning:
+  grid:
+    gate.budget: [0.1, 0.25, 0.5]
+    gate.budget_weight: [1.0]

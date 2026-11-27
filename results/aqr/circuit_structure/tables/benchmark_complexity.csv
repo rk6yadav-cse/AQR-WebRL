@@ -1,0 +1,3 @@
+task_id,avg_action_candidates,max_action_candidates,avg_training_episode_steps,avg_eval_candidates_per_episode,random_success
+miniwob/click-button-v1,8.897429062259345,16,1.777145903678692,16.197111111111113,
+miniwob/click-checkboxes-v1,8.965140324963073,13,7.596539354294155,78.18922222222223,

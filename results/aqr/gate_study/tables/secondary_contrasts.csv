@@ -1,0 +1,4 @@
+treatment,control,metric,alternative,paired_seeds,treatment_mean,control_mean,mean_difference,ci95_low,ci95_high,p_value,min_attainable_p,cliffs_delta,holm_p_value
+aqr_dqn,aqr_random_gate_dqn,macro_success,two-sided,5,0.277,0.28300000000000003,-0.006000000000000005,-0.018000000000000016,0.005500000000000005,0.5,0.0625,-0.36,1.0
+aqr_dqn,residual_vqqn_dqn,macro_success,two-sided,5,0.277,0.28750000000000003,-0.010499999999999987,-0.015500000000000003,-0.0064999999999999945,0.0625,0.0625,-0.76,0.1875
+aqr_shortlist_dqn,aqr_dqn,macro_success,two-sided,5,0.2765,0.277,-0.0005000000000000115,-0.010499999999999987,0.009499999999999963,1.0,0.0625,-0.12,1.0

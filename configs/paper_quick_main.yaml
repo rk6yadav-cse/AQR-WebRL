@@ -1,0 +1,44 @@
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/enter-text-v1
+methods:
+  - random
+  - mlp_dqn
+  - gnn_dqn
+  - gnn_matched_dqn
+  - vqqn_dqn
+seeds: [0]
+train_interactions: 120
+eval_episodes: 5
+eval_interval: 60
+checkpoint_eval_episodes: 3
+eval_seed_base: 100000
+render_mode: headless
+output_dir: results/paper_artifacts
+checkpoint_dir: checkpoints/paper_artifacts
+max_steps:
+  miniwob/click-button-v1: 8
+  miniwob/enter-text-v1: 12
+dqn:
+  gamma: 0.99
+  replay_capacity: 1000
+  batch_size: 4
+  learning_starts: 20
+  learning_rate: 0.0003
+  train_every: 16
+  target_update_interval: 50
+  epsilon_start: 1.0
+  epsilon_end: 0.1
+  epsilon_decay_fraction: 0.7
+  grad_clip_norm: 1.0
+model:
+  hidden_dim: 64
+  matched_hidden_dim: 8
+  gnn_layers: 1
+  gnn_dim: 32
+  vqqn_qubits: 4
+  vqqn_layers: 1
+  vqqn_shots: null
+  vqqn_noise: 0.0
+  vqqn_entanglement: true
+  vqqn_data_reuploading: true

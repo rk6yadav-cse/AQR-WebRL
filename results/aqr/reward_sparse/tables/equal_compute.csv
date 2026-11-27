@@ -1,0 +1,13 @@
+task_id,base_method,method,budget_train_seconds,success_at_budget,ci95_low,ci95_high,seeds
+miniwob/click-button-v1,aqr_dqn,aqr_dqn,843.1812293999828,0.95,0.9,0.99,5
+miniwob/click-button-v1,fourier_dqn,fourier_dqn,843.1812293999828,0.95,0.9099999999999999,0.99,5
+miniwob/click-button-v1,gnn_matched_dqn,gnn_matched_dqn,843.1812293999828,0.99,0.97,1.0,5
+miniwob/click-button-v1,vqqn_dqn,vqqn_dqn,843.1812293999828,0.9400000000000001,0.9099999999999999,0.9700000000000001,5
+miniwob/click-checkboxes-v1,aqr_dqn,aqr_dqn,753.6352560999803,0.06,0.030000000000000006,0.09,5
+miniwob/click-checkboxes-v1,fourier_dqn,fourier_dqn,753.6352560999803,0.08,0.05,0.12,5
+miniwob/click-checkboxes-v1,gnn_matched_dqn,gnn_matched_dqn,753.6352560999803,0.08,0.06,0.1,5
+miniwob/click-checkboxes-v1,vqqn_dqn,vqqn_dqn,753.6352560999803,0.06,0.05,0.08,5
+miniwob/enter-text-v1,aqr_dqn,aqr_dqn,828.337327300047,0.9,0.79,0.99,5
+miniwob/enter-text-v1,fourier_dqn,fourier_dqn,828.337327300047,1.0,1.0,1.0,5
+miniwob/enter-text-v1,gnn_matched_dqn,gnn_matched_dqn,828.337327300047,1.0,1.0,1.0,5
+miniwob/enter-text-v1,vqqn_dqn,vqqn_dqn,828.337327300047,1.0,1.0,1.0,5

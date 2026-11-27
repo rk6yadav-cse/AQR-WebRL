@@ -1,0 +1,8 @@
+{
+  "frozen_at": "2026-09-24 12:54:13",
+  "source_tree_sha256": "1d947811ab57a8226ad10ea86787d74f7ffa35f0cd0113fcd3d5c5241813d2f3",
+  "source_files": 81,
+  "result_files": 195,
+  "final_checkpoints": 215,
+  "note": "VQ-WebRL 1.0 snapshot taken before the AQR-WebRL 2.0 upgrade."
+}

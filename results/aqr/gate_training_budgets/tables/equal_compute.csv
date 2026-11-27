@@ -1,0 +1,7 @@
+task_id,base_method,method,budget_train_seconds,success_at_budget,ci95_low,ci95_high,seeds
+miniwob/click-checkboxes-v1,aqr_dqn,aqr_dqn@t00,1253.9175259000622,0.030000000000000006,0.01,0.05,5
+miniwob/click-checkboxes-v1,aqr_dqn,aqr_dqn@t01,1253.9175259000622,0.08,0.05,0.12,5
+miniwob/click-checkboxes-v1,aqr_dqn,aqr_dqn@t02,1253.9175259000622,0.06,0.05,0.08,5
+miniwob/form-sequence-2-v1,aqr_dqn,aqr_dqn@t00,1290.5516049997532,0.0,0.0,0.0,5
+miniwob/form-sequence-2-v1,aqr_dqn,aqr_dqn@t01,1290.5516049997532,0.01,0.0,0.030000000000000006,5
+miniwob/form-sequence-2-v1,aqr_dqn,aqr_dqn@t02,1290.5516049997532,0.0,0.0,0.0,5

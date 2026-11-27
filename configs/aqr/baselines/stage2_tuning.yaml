@@ -1,0 +1,30 @@
+# Stage 2a - comparable hyperparameter search for every method (plan section 4).
+# Same grid for every method; development seeds and validation instances only.
+# After it finishes:
+#   python -m aqr_webrl.select_hparams --suite-root results/aqr/stage2_tuning \
+#          --metric auc --output configs/aqr/selected/stage2_hparams.yaml
+extends: ../base.yaml
+name: stage2_tuning
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/enter-text-v1
+  - miniwob/click-checkboxes-v1
+methods:
+  - gnn_dqn
+  - gnn_matched_dqn
+  - fourier_dqn
+  - vqqn_dqn
+  - residual_vqqn_dqn
+  - residual_fourier_dqn
+  - aqr_dqn
+  - aqr_classical_dqn
+seeds: [100, 101]                 # development seeds, never reused for final runs
+train_interactions: 5000
+eval_interval: 500
+checkpoint_eval_episodes: 20
+eval_episodes: 20
+test_seed_base: 40000000          # tuning-only test instances (TUNING_TEST_SEED_BASE)
+tuning:
+  grid:
+    dqn.gamma: [0.9, 0.95, 0.99]  # addresses the v1.0 no-op looping failure mode
+    dqn.learning_rate: [0.0001, 0.0003]

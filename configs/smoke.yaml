@@ -1,0 +1,33 @@
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/enter-text-v1
+methods:
+  - random
+  - mlp_dqn
+seeds: [0]
+train_interactions: 20
+eval_episodes: 3
+render_mode: headless
+output_dir: results/smoke
+checkpoint_dir: checkpoints/smoke
+max_steps:
+  miniwob/click-button-v1: 8
+  miniwob/enter-text-v1: 12
+dqn:
+  gamma: 0.99
+  replay_capacity: 1000
+  batch_size: 4
+  learning_starts: 4
+  learning_rate: 0.001
+  target_update_interval: 10
+  epsilon_start: 1.0
+  epsilon_end: 0.1
+  epsilon_decay_fraction: 0.7
+  grad_clip_norm: 1.0
+model:
+  hidden_dim: 64
+  gnn_layers: 1
+  gnn_dim: 64
+  vqqn_qubits: 4
+  vqqn_layers: 1
+  vqqn_shots: null

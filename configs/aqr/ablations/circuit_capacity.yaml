@@ -1,0 +1,14 @@
+# Stage 5 - RQ6 screening: qubits x layers (plan section 6.2). Screen with few seeds,
+# then keep a limited set of configurations for final evaluation.
+extends: ../base.yaml
+name: circuit_capacity
+hparams_file: configs/aqr/selected/stage2_hparams.yaml
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/click-checkboxes-v1
+methods: [vqqn_dqn]
+seeds: [0, 1, 2]
+tuning:
+  grid:
+    quantum.qubits: [2, 4, 6]
+    quantum.layers: [1, 2, 4]

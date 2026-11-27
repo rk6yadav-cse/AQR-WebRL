@@ -1,0 +1,33 @@
+tasks:
+  - miniwob/click-button-v1
+methods:
+  - vqqn_dqn
+seeds: [0]
+train_interactions: 4
+eval_episodes: 1
+render_mode: headless
+output_dir: results/smoke
+checkpoint_dir: checkpoints/smoke
+max_steps:
+  miniwob/click-button-v1: 8
+dqn:
+  gamma: 0.99
+  replay_capacity: 128
+  batch_size: 2
+  learning_starts: 2
+  learning_rate: 0.001
+  target_update_interval: 4
+  epsilon_start: 1.0
+  epsilon_end: 0.1
+  epsilon_decay_fraction: 0.7
+  grad_clip_norm: 1.0
+model:
+  hidden_dim: 32
+  gnn_layers: 1
+  gnn_dim: 16
+  vqqn_qubits: 4
+  vqqn_layers: 1
+  vqqn_shots: null
+  vqqn_noise: 0.0
+  vqqn_entanglement: true
+  vqqn_data_reuploading: true

@@ -1,0 +1,16 @@
+# Ablation - official sparse MiniWoB reward only (no potential-based shaping), so the
+# paper can show whether conclusions depend on the shaped training reward.
+extends: ../base.yaml
+name: reward_sparse
+hparams_file: configs/aqr/selected/stage2_hparams.yaml
+tasks:
+  - miniwob/click-button-v1
+  - miniwob/enter-text-v1
+  - miniwob/click-checkboxes-v1
+methods: [gnn_matched_dqn, fourier_dqn, vqqn_dqn, aqr_dqn]
+seeds: [0, 1, 2, 3, 4]
+method_overrides:
+  gnn_matched_dqn: {dqn: {reward_shaping_lambda: 0.0}}
+  fourier_dqn: {dqn: {reward_shaping_lambda: 0.0}}
+  vqqn_dqn: {dqn: {reward_shaping_lambda: 0.0}}
+  aqr_dqn: {dqn: {reward_shaping_lambda: 0.0}}

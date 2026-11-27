@@ -1,0 +1,16 @@
+{
+  "cuda_device_count": 1,
+  "cuda_devices": [
+    "NVIDIA GeForce RTX 4070 Laptop GPU"
+  ],
+  "gymnasium": "1.3.0",
+  "miniwob": "1.0.1",
+  "numpy": "2.4.6",
+  "pennylane": "0.45.1",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "torch": "2.12.1+cu126",
+  "torch_cuda_available": true,
+  "torch_cuda_version": "12.6"
+}

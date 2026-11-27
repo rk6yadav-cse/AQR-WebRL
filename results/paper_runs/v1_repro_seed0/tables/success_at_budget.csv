@@ -1,0 +1,5 @@
+config_name,task_id,algorithm,seed,success_at_5,success_at_10,success_at_15,success_at_20
+v1_repro_classical_seed0,miniwob/click-button-v1,gnn_dqn,0,0.88,0.88,0.88,0.88
+v1_repro_classical_seed0,miniwob/click-button-v1,gnn_matched_dqn,0,0.58,0.58,0.58,0.58
+v1_repro_classical_seed0,miniwob/enter-text-v1,gnn_dqn,0,1.0,1.0,1.0,1.0
+v1_repro_classical_seed0,miniwob/enter-text-v1,gnn_matched_dqn,0,0.82,0.82,0.82,0.82
